@@ -1,0 +1,90 @@
+﻿TEZCATL para Windows
+Términos de uso y aviso de privacidad de la app de escritorio
+Documento vigente desde la versión 0.7.0 (diciembre de 2026)
+
+Léelo antes de instalar. Al elegir «Acepto el acuerdo» y continuar, aceptas estos términos.
+
+
+1. QUÉ ES TEZCATL
+
+TEZCATL es una plataforma independiente de inteligencia cívica sobre México: reúne
+datos públicos y oficiales (economía, presupuesto, contratos, legislación, medios y
+más), explica de dónde sale cada cifra y ayuda a revisar información antes de
+publicarla. No es un sitio del gobierno ni habla en nombre de ninguna institución.
+
+
+2. QUÉ DATOS GUARDA Y DÓNDE
+
+Todo se guarda en este equipo, en la carpeta:
+    %LOCALAPPDATA%\TEZCATL
+(normalmente C:\Users\TU_USUARIO\AppData\Local\TEZCATL)
+
+- Tu cuenta, si creas una: correo y contraseña. La contraseña se guarda cifrada con
+  Argon2; nadie puede leerla, ni siquiera quien administra el equipo.
+- La base de datos local con los indicadores descargados de fuentes públicas.
+- Tus preferencias (tema, tamaño de letra, avisos).
+- Un registro técnico de errores (sin contraseñas) para poder diagnosticar fallas.
+
+TEZCATL no tiene publicidad, no vende datos y no envía estadísticas de uso.
+
+
+3. CUÁNDO SE CONECTA A INTERNET
+
+- Para descargar datos públicos de fuentes oficiales (por ejemplo INEGI, Banxico,
+  Diario Oficial de la Federación y portales de datos abiertos).
+- Para buscar actualizaciones de la app en GitHub: una vez al abrirla (puedes
+  apagarlo en Ajustes > Actualizaciones) y cuando lo pides ahí mismo.
+Ninguna de esas conexiones envía tu correo, tu contraseña ni lo que escribes.
+
+
+4. PERMISOS QUE PIDE LA INSTALACIÓN
+
+- Permiso de administrador (aviso de Windows «¿Quieres permitir que esta app haga
+  cambios?») para instalar en Archivos de programa para todas las cuentas del equipo.
+  Si no eres administrador, puedes elegir instalar sólo para tu usuario.
+- Crear accesos directos en el escritorio y en el menú Inicio.
+- Cerrar TEZCATL si está abierto mientras se actualiza.
+La app abre su ventana con Microsoft Edge, que ya viene en Windows 10 y 11, con un
+perfil propio separado del tuyo: no ve tus pestañas, contraseñas ni historial.
+
+
+5. ACTUALIZACIONES
+
+La app sólo instala versiones publicadas en el repositorio oficial de TEZCATL en
+GitHub y sólo si la huella SHA-256 del instalador coincide con la publicada. Si no
+coincide, el archivo se borra y no se instala nada. Tú decides cuándo actualizar.
+
+
+6. USO RESPONSABLE DE LA INFORMACIÓN
+
+TEZCATL trabaja sólo con información pública sobre actos públicos de personas
+servidoras públicas, instituciones y empresas. Al usarla te comprometes a:
+- No usarla para acosar, exhibir ni buscar datos privados de personas (domicilios,
+  teléfonos, familiares, datos de salud o cualquier dato personal sensible).
+- Verificar cada dato con la fuente oficial antes de publicarlo y citarla.
+- Respetar el derecho de réplica de las personas e instituciones mencionadas.
+- No intentar acceder a sistemas ajenos ni evadir medidas de seguridad.
+
+
+7. TUS DERECHOS SOBRE TUS DATOS (ARCO)
+
+Puedes acceder, rectificar, cancelar u oponerte al uso de tus datos personales:
+- Desde la app: Mi cuenta > Descargar mis datos / Borrar mi cuenta.
+- Por escrito con la persona responsable, cuyos datos de contacto aparecen en la app
+  en Aviso de privacidad. El tratamiento se rige por la legislación mexicana de
+  protección de datos personales en posesión de los particulares.
+
+
+8. SIN GARANTÍA
+
+TEZCATL se ofrece «tal cual». Las cifras provienen de fuentes públicas que pueden
+cambiar, corregirse o tener errores. Antes de tomar decisiones o publicar, revisa la
+fuente original que la app indica en cada dato.
+
+
+9. DESINSTALAR
+
+Desinstala desde Configuración de Windows > Aplicaciones, o desde Inicio > TEZCATL >
+Desinstalar TEZCATL. Al terminar, el desinstalador te pregunta si también quieres
+borrar tus datos de %LOCALAPPDATA%\TEZCATL. Si respondes que no, se conservan y se
+usarán si vuelves a instalar.
