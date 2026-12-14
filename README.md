@@ -25,7 +25,8 @@ Requisitos: Windows 10 u 11 de 64 bits, unos 300 MB libres e internet para desca
    **«Instalar sólo para mí»**.
 4. Lee y acepta los términos y el aviso de privacidad.
 5. Deja marcado **«Crear un acceso directo en el escritorio»** y pulsa **Instalar**. Al terminar, TEZCATL se abre solo.
-6. La primera cuenta que crees en la app queda como **administradora**.
+6. Crea tu cuenta para entrar: vive sólo en tu equipo, no se envía a ningún servidor y no pide confirmar el correo. La
+   primera que crees queda como **administradora**.
 
 ## Usar
 
@@ -35,7 +36,7 @@ para periodistas.
 
 ## Actualizar
 
-TEZCATL avisa al abrir si hay una versión nueva. También puedes ir a **Ajustes → Actualizaciones** (o a Inicio →
+TEZCATL avisa al abrir si hay una versión nueva. También puedes ir a **Ajustes → Aplicación** (o a Inicio →
 TEZCATL → «Buscar actualizaciones») y pulsar **«Descargar e instalar»**. La app descarga el instalador de este
 repositorio, comprueba su huella SHA-256 y sólo entonces lo abre. Tus datos se conservan.
 

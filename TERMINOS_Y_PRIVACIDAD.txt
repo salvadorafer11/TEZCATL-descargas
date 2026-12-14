@@ -1,6 +1,6 @@
 ﻿TEZCATL para Windows
 Términos de uso y aviso de privacidad de la app de escritorio
-Documento vigente desde la versión 0.7.0 (diciembre de 2026)
+Documento vigente desde la versión 0.9.0 (diciembre de 2026)
 
 Léelo antes de instalar. Al elegir «Acepto el acuerdo» y continuar, aceptas estos términos.
 
@@ -19,8 +19,11 @@ Todo se guarda en este equipo, en la carpeta:
     %LOCALAPPDATA%\TEZCATL
 (normalmente C:\Users\TU_USUARIO\AppData\Local\TEZCATL)
 
-- Tu cuenta, si creas una: correo y contraseña. La contraseña se guarda cifrada con
-  Argon2; nadie puede leerla, ni siquiera quien administra el equipo.
+- Tu cuenta: correo, nombre visible y contraseña. Hace falta para entrar, vive sólo
+  en este equipo y no se envía a ningún servidor. De la contraseña se guarda una
+  huella Argon2; nadie puede leerla, ni siquiera quien administra el equipo.
+- Si olvidas tu contraseña, el código para cambiarla se deja en un archivo dentro de
+  esa misma carpeta y vence a los 15 minutos.
 - La base de datos local con los indicadores descargados de fuentes públicas.
 - Tus preferencias (tema, tamaño de letra, avisos).
 - Un registro técnico de errores (sin contraseñas) para poder diagnosticar fallas.
@@ -33,7 +36,7 @@ TEZCATL no tiene publicidad, no vende datos y no envía estadísticas de uso.
 - Para descargar datos públicos de fuentes oficiales (por ejemplo INEGI, Banxico,
   Diario Oficial de la Federación y portales de datos abiertos).
 - Para buscar actualizaciones de la app en GitHub: una vez al abrirla (puedes
-  apagarlo en Ajustes > Actualizaciones) y cuando lo pides ahí mismo.
+  apagarlo en Ajustes > Aplicación) y cuando lo pides ahí mismo.
 Ninguna de esas conexiones envía tu correo, tu contraseña ni lo que escribes.
 
 
@@ -69,7 +72,7 @@ servidoras públicas, instituciones y empresas. Al usarla te comprometes a:
 7. TUS DERECHOS SOBRE TUS DATOS (ARCO)
 
 Puedes acceder, rectificar, cancelar u oponerte al uso de tus datos personales:
-- Desde la app: Mi cuenta > Descargar mis datos / Borrar mi cuenta.
+- Desde la app: Ajustes > Privacidad y datos (descargar mis datos o borrar mi cuenta).
 - Por escrito con la persona responsable, cuyos datos de contacto aparecen en la app
   en Aviso de privacidad. El tratamiento se rige por la legislación mexicana de
   protección de datos personales en posesión de los particulares.
