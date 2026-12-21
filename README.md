@@ -4,7 +4,7 @@
 (economía, presupuesto, leyes, elecciones, noticias y más) y dice de dónde sale cada cifra. No es un sitio del
 gobierno.
 
-Este repositorio **sólo contiene los instaladores** de la app de Windows y sus notas de versión. El código fuente es
+Este repositorio **sólo contiene los instaladores y el paquete para memoria USB** de la app de Windows y sus notas de versión. El código fuente es
 privado.
 
 ---
@@ -14,19 +14,29 @@ privado.
 1. Entra a **[la última versión](../../releases/latest)**.
 2. En «Assets», descarga **`TEZCATL-Instalador-X.Y.Z.exe`**.
 
-Requisitos: Windows 10 u 11 de 64 bits, unos 300 MB libres e internet para descargar los datos públicos.
+Requisitos: Windows 10 u 11 de 64 bits, unos 500 MB libres e internet para descargar los datos públicos.
 
 ## Instalar
 
 1. Abre el archivo descargado.
 2. Si aparece **«Windows protegió su PC»**, elige **«Más información» → «Ejecutar de todas formas»**.
    Aparece porque el instalador todavía no tiene firma digital. Si quieres, antes compara su huella (ver abajo).
-3. Windows pregunta si permites que haga cambios: elige **Sí**. Si no eres administrador del equipo, elige
-   **«Instalar sólo para mí»**.
+3. Elige **«Instalar para mí solamente»**: funciona igual y no pide permisos. «Para todos los usuarios» conviene cuando
+   varias cuentas de Windows usan el equipo, y pide permiso de administrador.
 4. Lee y acepta los términos y el aviso de privacidad.
 5. Deja marcado **«Crear un acceso directo en el escritorio»** y pulsa **Instalar**. Al terminar, TEZCATL se abre solo.
 6. Crea tu cuenta para entrar: vive sólo en tu equipo, no se envía a ningún servidor y no pide confirmar el correo. La
    primera que crees queda como **administradora**.
+
+## Pasarlo a otra persona en una memoria USB
+
+1. En «Assets», descarga **`TEZCATL-USB-X.Y.Z.zip`**.
+2. Clic derecho → **«Extraer todo»**, y copia la carpeta **TEZCATL** completa a la memoria.
+3. En la otra computadora: abrir esa carpeta y doble clic en **INSTALAR_TEZCATL**. Comprueba el instalador antes de
+   abrirlo y no necesita internet.
+
+La carpeta trae una guía con imágenes de cada ventana (también en PDF para imprimir) y, para quien usa Claude, un ayudante
+que acompaña paso a paso por chat. Tu cuenta y tus datos no viajan en la memoria.
 
 ## Usar
 
